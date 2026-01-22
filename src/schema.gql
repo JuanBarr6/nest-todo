@@ -1,0 +1,14 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Query {
+  """Initialization"""
+  Other: String!
+
+  """Health Check"""
+  getRandomNumber: Float!
+
+  """Get Random Number up to max"""
+  getRandomFromZeroTo(max: Int): Int!
+}
