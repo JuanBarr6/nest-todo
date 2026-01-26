@@ -2,6 +2,13 @@
 # THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
 # ------------------------------------------------------
 
+type Todo {
+  id: Float!
+  title: String!
+  description: String!
+  isCompleted: Boolean!
+}
+
 type Query {
   """Initialization"""
   Other: String!
@@ -11,4 +18,10 @@ type Query {
 
   """Get Random Number up to max"""
   getRandomFromZeroTo(max: Int): Int!
+
+  """Get all todos"""
+  todos: [Todo!]!
+
+  """Get a todo by ID"""
+  todo(id: Int!): Todo!
 }
